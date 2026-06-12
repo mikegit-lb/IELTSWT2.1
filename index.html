@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Session 6 — Writing Task 2: Structure + Opinion Essay | LBEnglishCo</title>
+<style>
+  :root{--blue:#1a4fa0;--blue-light:#e8f0fb;--green:#1a7a4a;--green-light:#e6f5ee;--amber:#b45309;--amber-light:#fef3c7;--red:#991b1b;--red-light:#fee2e2;--grey:#374151;--border:#d1d5db}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#f8fafc;color:var(--grey);font-size:15px}
+  header{background:#7c3aed;color:white;padding:28px 32px}
+  header .back{font-size:0.8rem;opacity:0.7;margin-bottom:8px;display:block;text-decoration:none;color:white}
+  header h1{font-size:1.6rem;font-weight:700;margin-bottom:6px}
+  header .meta{font-size:0.85rem;opacity:0.8;display:flex;gap:20px;flex-wrap:wrap;margin-top:8px}
+  main{max-width:860px;margin:0 auto;padding:32px 20px}
+  .objectives{background:#f5f3ff;border-radius:10px;padding:18px 22px;margin-bottom:28px}
+  .objectives h3{color:#7c3aed;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;font-weight:700}
+  .objectives ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .objectives li{background:white;border:1px solid #c4b5fd;border-radius:6px;padding:4px 12px;font-size:0.84rem;color:#7c3aed}
+  h2{font-size:1.15rem;font-weight:700;color:#7c3aed;margin:32px 0 14px;padding-bottom:8px;border-bottom:2px solid #f5f3ff}
+  h3{font-size:1rem;font-weight:700;margin:20px 0 10px}
+  p{line-height:1.65;margin-bottom:10px}
+  .section{background:white;border:1px solid var(--border);border-radius:10px;padding:22px;margin-bottom:20px}
+  .coach{background:#f0fdf4;border-left:4px solid var(--green);border-radius:6px;padding:14px 18px;margin:14px 0;font-style:italic;font-size:0.9rem}
+  .coach strong{color:var(--green);font-style:normal;display:block;margin-bottom:4px;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.04em}
+  .turkish{background:var(--amber-light);border-left:4px solid var(--amber);border-radius:6px;padding:14px 18px;margin:14px 0;font-size:0.88rem}
+  .turkish strong{color:var(--amber);display:block;margin-bottom:6px;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.04em}
+  .grammar-box{background:#1a4fa0;color:white;border-radius:10px;padding:20px;margin:14px 0}
+  .grammar-box h4{margin-bottom:12px;font-size:1rem}
+  .grammar-row{background:rgba(255,255,255,0.1);border-radius:6px;padding:10px 14px;margin:8px 0;font-size:0.88rem;line-height:1.6}
+  .grammar-row .bad{color:#fca5a5;font-style:italic}
+  .grammar-row .good{color:#86efac;font-weight:600}
+  .structure-flow{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+  .struct-row{border-radius:8px;padding:14px 18px;font-size:0.9rem}
+  .struct-intro{background:#ede9fe;border:2px solid #c4b5fd}
+  .struct-body{background:#e0f2fe;border:2px solid #7dd3fc}
+  .struct-conc{background:var(--green-light);border:2px solid #86efac}
+  .struct-row h4{font-size:0.82rem;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:6px;font-weight:700}
+  .struct-intro h4{color:#7c3aed}
+  .struct-body h4{color:#1e40af}
+  .struct-conc h4{color:var(--green)}
+  .model{background:#f8fafc;border:2px solid var(--green-light);border-radius:10px;padding:18px;margin:14px 0}
+  .model .band{display:inline-block;padding:3px 10px;background:#7c3aed;color:white;border-radius:5px;font-size:0.78rem;font-weight:700;margin-bottom:10px}
+  .model p{font-size:0.9rem;color:#374151;line-height:1.75}
+  .annotation{font-size:0.82rem;color:var(--green);margin-top:6px;font-weight:600;display:block}
+  .exercise{background:white;border:2px solid #ede9fe;border-radius:10px;padding:20px;margin:16px 0}
+  .exercise h4{color:#7c3aed;font-weight:700;margin-bottom:14px;font-size:0.95rem}
+  .q-item{margin:12px 0;padding:12px 16px;background:#f8fafc;border-radius:8px;border:1px solid var(--border)}
+  .q-item textarea{width:100%;padding:8px;border:1px solid var(--border);border-radius:5px;font-size:0.9rem;margin-top:6px;min-height:80px;resize:vertical}
+  .answer{display:none;padding:10px 14px;background:var(--green-light);border-radius:5px;font-size:0.88rem;color:var(--green);margin-top:8px}
+  .answer.show{display:block}
+  .btn{display:inline-block;margin-top:10px;padding:8px 18px;background:#7c3aed;color:white;border:none;border-radius:7px;cursor:pointer;font-size:0.87rem;font-weight:600}
+  .btn:hover{background:#6d28d9}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:0.88rem}
+  th{background:#7c3aed;color:white;padding:8px 12px;text-align:left}
+  td{padding:8px 12px;border-bottom:1px solid var(--border)}
+  tr:nth-child(even) td{background:#f9fafb}
+  .timer-box{background:white;border:2px solid #7c3aed;border-radius:10px;padding:16px 22px;margin:16px 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .timer-display{font-size:2rem;font-weight:700;color:#7c3aed}
+  .timer-btn{padding:8px 18px;border:none;border-radius:6px;font-size:0.88rem;font-weight:600;cursor:pointer;background:#7c3aed;color:white}
+  footer{text-align:center;padding:24px;font-size:0.8rem;color:#9ca3af;border-top:1px solid var(--border);margin-top:20px}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← Back to 12-Hour Plan Index</a>
+  <h1>Session 6 — Writing Task 2: Structure + Opinion Essay</h1>
+  <div class="meta"><span>✍️ Writing Task 2</span><span>⏱ 60 minutes</span><span>🎯 Band 5.5 → 6.5</span><span>Pair with Collins Writing for IELTS, Units 7–10</span></div>
+</header>
+<main>
+
+<div class="objectives">
+  <h3>I Can… Objectives</h3>
+  <ul>
+    <li>✅ Apply the 4-paragraph structure to any Task 2 question</li>
+    <li>✅ Write a strong thesis statement for opinion essays</li>
+    <li>✅ Use complex sentence structures (subordinate clauses, concession)</li>
+    <li>✅ Plan and write an opinion essay in 40 minutes</li>
+  </ul>
+</div>
+
+<!-- THE 4-PARAGRAPH STRUCTURE -->
+<h2>🏗️ The 4-Paragraph Framework (10 min)</h2>
+<div class="section">
+  <div class="structure-flow">
+    <div class="struct-row struct-intro">
+      <h4>Paragraph 1 — Introduction (40–60 words)</h4>
+      <p>Sentence 1: Background — paraphrase the topic statement from the question.<br>
+      Sentence 2: Thesis — state your position clearly. What will this essay argue/discuss?<br>
+      <strong>Key rule:</strong> Never introduce your examples or arguments here. Just background + position.</p>
+    </div>
+    <div class="struct-row struct-body">
+      <h4>Paragraph 2 — Main Body 1 (80–100 words)</h4>
+      <p>Topic sentence → Explanation → Example (hypothetical is fine: "For instance, if...") → Link back to thesis<br>
+      <strong>Key rule:</strong> One central idea per paragraph. Don't jump between ideas.</p>
+    </div>
+    <div class="struct-row struct-body">
+      <h4>Paragraph 3 — Main Body 2 (80–100 words)</h4>
+      <p>For Opinion essays: Acknowledge counterargument → Refute it.<br>
+      For Discussion essays: Present the second view with support.<br>
+      <strong>Key rule:</strong> The topic sentence of Body 2 must be different from Body 1.</p>
+    </div>
+    <div class="struct-row struct-conc">
+      <h4>Paragraph 4 — Conclusion (40–50 words)</h4>
+      <p>Restate your thesis in different words → One-line summary of main points → Optional: recommendation or prediction.<br>
+      <strong>Key rule:</strong> Never introduce new ideas in the conclusion.</p>
+    </div>
+  </div>
+
+  <div class="coach">
+    <strong>Mike says:</strong>
+    "Every Task 2 essay you write for me should have exactly four paragraphs. Not three, not five — four. Introduction, Body 1, Body 2, Conclusion. I know some teachers tell you to write five or six paragraphs, but at Band 6.5, a clear, well-developed four-paragraph essay beats a rushed six-paragraph essay every time. Four paragraphs done well. That's the target."
+  </div>
+</div>
+
+<!-- GRAMMAR: COMPLEX SENTENCES -->
+<h2>📐 Grammar Note — Complex Sentences at Band 6–7 (12 min)</h2>
+<div class="section">
+  <p>GRA band 6+ requires "a mix of simple and complex sentence forms". Band 6.5 requires frequent error-free complex sentences. Here are the key structures:</p>
+
+  <div class="grammar-box">
+    <h4>Structure 1 — Subordinate Clause (concession)</h4>
+    <div class="grammar-row">
+      <div class="bad">✗ "Technology has benefits. But it also has problems."</div>
+      <div class="good">✓ "Although technology offers significant benefits, it also presents considerable challenges."</div>
+    </div>
+    <div class="grammar-row">
+      <div class="good">Pattern: Although / Even though / While + [clause 1], [clause 2]</div>
+    </div>
+  </div>
+
+  <div class="grammar-box">
+    <h4>Structure 2 — Conditional Sentences (Band 6.5+)</h4>
+    <div class="grammar-row">
+      <div class="bad">✗ "If the government invests more, education will improve." (fine but basic)</div>
+      <div class="good">✓ "Were the government to invest more substantially in education, significant improvements in outcomes would be expected." (inverted conditional — Band 7)</div>
+    </div>
+    <div class="grammar-row">
+      <div class="good">Type 2: "If [past simple], [would + infinitive]" — use for hypothetical examples<br>
+      "If every child had access to quality schooling, social inequality would be substantially reduced."</div>
+    </div>
+  </div>
+
+  <div class="grammar-box">
+    <h4>Structure 3 — Noun Clauses as Subject/Object</h4>
+    <div class="grammar-row">
+      <div class="bad">✗ "It is important. Students should learn critical thinking."</div>
+      <div class="good">✓ "It is widely acknowledged that developing critical thinking skills is essential for students in modern education."</div>
+    </div>
+    <div class="grammar-row">
+      <div class="good">Pattern: It is [adjective/past participle] that [noun clause]<br>
+      "It is often argued that... / It is widely believed that... / It remains the case that..."</div>
+    </div>
+  </div>
+
+  <div class="turkish">
+    <strong>🇹🇷 Turkish L1 Alert — Complex Sentences</strong>
+    Turkish has a highly developed system of subordination using verb suffixes and postpositions — but this doesn't map directly onto English complex sentences. Turkish students often produce correct simple sentences but avoid complex ones, or they produce complex sentences with word-order errors (SOV → SVO confusion). The key practice: <strong>write one complex sentence, then check the word order</strong>. The verb in the subordinate clause must stay in its clause — it cannot be pushed to the end of the sentence as it would be in Turkish.
+  </div>
+
+  <div class="exercise">
+    <h4>Sentence Upgrade — Rewrite each pair as one complex sentence at Band 6–7 level</h4>
+    <div class="q-item">
+      <p><strong>1.</strong> "Online learning is convenient. It also has disadvantages."</p>
+      <textarea placeholder="Write one complex sentence..."></textarea>
+      <div class="answer" id="cs1">✅ "Although online learning offers considerable convenience, it is not without its drawbacks." / "While online learning is undeniably convenient, it also presents a number of significant challenges."</div>
+      <button class="btn" onclick="document.getElementById('cs1').classList.toggle('show')">Show Answer</button>
+    </div>
+    <div class="q-item">
+      <p><strong>2.</strong> "The government should fund the arts. This will benefit society."</p>
+      <textarea placeholder="Write one complex sentence..."></textarea>
+      <div class="answer" id="cs2">✅ "If the government were to allocate funding to the arts, this would generate substantial benefits for society as a whole." / "Government funding of the arts, it can be argued, would prove beneficial for society in both cultural and economic terms."</div>
+      <button class="btn" onclick="document.getElementById('cs2').classList.toggle('show')">Show Answer</button>
+    </div>
+    <div class="q-item">
+      <p><strong>3.</strong> "Many people use social media. This has changed communication."</p>
+      <textarea placeholder="Write one complex sentence..."></textarea>
+      <div class="answer" id="cs3">✅ "The widespread adoption of social media by large segments of the population has fundamentally transformed the way in which people communicate." / "It is widely acknowledged that the proliferation of social media has brought about a profound shift in communication patterns."</div>
+      <button class="btn" onclick="document.getElementById('cs3').classList.toggle('show')">Show Answer</button>
+    </div>
+  </div>
+</div>
+
+<!-- OPINION ESSAY: THESIS STATEMENT -->
+<h2>✍️ The Opinion Essay — Thesis Statement Formula (8 min)</h2>
+<div class="section">
+  <table>
+    <tr><th>Question type</th><th>How to identify it</th><th>Thesis formula</th></tr>
+    <tr><td>Strong agreement</td><td>"To what extent do you agree?" → you fully agree</td><td>"This essay will argue that [position], because [reason 1] and [reason 2]."</td></tr>
+    <tr><td>Partial agreement</td><td>"To what extent do you agree?" → you partly agree</td><td>"While [some truth in opposing view], this essay will argue that [your position]."</td></tr>
+    <tr><td>Discussion + opinion</td><td>"Discuss both views and give your own opinion"</td><td>"Both views have merit; however, this essay will argue that [your opinion] is ultimately more convincing."</td></tr>
+  </table>
+
+  <div class="exercise">
+    <h4>Write a thesis statement for this question:</h4>
+    <div class="q-item">
+      <p><em>"Some people believe that universities should focus primarily on academic knowledge, while others argue that they should also teach practical skills. To what extent do you agree with the second view?"</em></p>
+      <textarea placeholder="Write your thesis statement (1–2 sentences)..."></textarea>
+      <div class="answer" id="thesis1">✅ <strong>Strong agreement:</strong> "This essay strongly supports the view that universities should integrate practical skills alongside academic knowledge, as graduates who possess both theoretical understanding and real-world competencies are better equipped for the modern workforce."<br><br>
+      ✅ <strong>Partial agreement:</strong> "While the academic tradition of universities should be preserved, this essay argues that incorporating practical skill development is an increasingly vital addition to higher education, particularly given the demands of the contemporary job market."</div>
+      <button class="btn" onclick="document.getElementById('thesis1').classList.toggle('show')">Show Model</button>
+    </div>
+  </div>
+</div>
+
+<!-- TIMED WRITING TASK -->
+<h2>⏱ Timed Opinion Essay (40 min)</h2>
+<div class="timer-box">
+  <div><div style="font-size:0.8rem;color:#6b7280">Task 2 Timer (40 minutes)</div><div class="timer-display" id="timer">40:00</div></div>
+  <button class="timer-btn" id="startBtn" onclick="startTimer()">▶ Start</button>
+  <button class="timer-btn" style="background:#e5e7eb;color:#374151;margin-left:8px" onclick="resetTimer()">↺ Reset</button>
+</div>
+
+<div class="section" style="border:2px solid #c4b5fd">
+  <h3>Task 2 — Opinion Essay</h3>
+  <div style="background:#f5f3ff;border-radius:8px;padding:16px;margin-bottom:14px;font-size:0.9rem;line-height:1.6">
+    <strong>"In many countries, young people are spending increasing amounts of time on social media platforms. Some argue that this has a negative impact on their mental health and social skills, while others believe the benefits of social media outweigh the drawbacks.</strong><br><br>
+    <strong>To what extent do you agree that social media has a negative impact on young people?"</strong>
+  </div>
+  <p style="font-size:0.85rem;color:#6b7280;margin-bottom:10px"><strong>Planning tip (5 minutes):</strong> Decide your position. Note 2 main arguments for your side. Plan your concession in Body 2.</p>
+  <textarea style="width:100%;min-height:280px;padding:12px;border:1px solid var(--border);border-radius:6px;font-size:0.9rem;line-height:1.7;resize:vertical" placeholder="Write your Task 2 response here. Aim for 280–310 words. Structure: Introduction (thesis) → Body 1 (agree: negative impact) → Body 2 (counterargument + refutation) → Conclusion."></textarea>
+
+  <div class="answer" id="t2model" style="margin-top:14px">
+    <h4 style="color:#7c3aed;margin-bottom:12px">Model Answer — Band 7 (291 words)</h4>
+    <p style="font-size:0.9rem;line-height:1.75;color:#374151">In recent years, the dramatic rise in social media usage among young people has prompted significant debate about its psychological and social consequences. This essay argues that, while social media is not without its benefits, it does pose a substantial threat to the mental wellbeing of young users when used without moderation.</p>
+    <p style="font-size:0.9rem;line-height:1.75;color:#374151;margin-top:8px">The most compelling argument in favour of this view concerns the link between social media use and declining mental health. Research consistently demonstrates that excessive exposure to curated online content leads young people to make unfavourable comparisons with their peers, fuelling feelings of inadequacy and anxiety. Furthermore, the addictive design of many platforms prolongs screen time, displacing activities such as exercise and face-to-face social interaction that are known to support psychological resilience. If young people were to spend even a portion of this time engaging in offline activities, improvements in mental health outcomes would be expected.</p>
+    <p style="font-size:0.9rem;line-height:1.75;color:#374151;margin-top:8px">Proponents of social media often argue that it facilitates connection and provides a platform for creative expression. While this is certainly true in some cases, such benefits are largely contingent on the manner in which platforms are used. For the majority of young users, passive consumption — scrolling, watching, and comparing — is far more common than active, meaningful engagement.</p>
+    <p style="font-size:0.9rem;line-height:1.75;color:#374151;margin-top:8px">In conclusion, although social media can offer certain advantages, its overall impact on young people's mental health is more harmful than beneficial when usage is unregulated. Governments and educational institutions have a shared responsibility to promote digital literacy and healthier online habits.</p>
+    <span class="annotation">Band 7 features: clear position held throughout ✓ · complex sentences ✓ · concession + refutation in Body 2 ✓ · wide vocabulary ✓ · cohesive devices varied ✓</span>
+  </div>
+  <button class="btn" onclick="document.getElementById('t2model').classList.toggle('show')">Show Model Answer</button>
+</div>
+
+<h2>📝 Homework</h2>
+<div class="section" style="background:#f5f3ff">
+  <ol style="padding-left:1.2em;line-height:2.2">
+    <li>Annotate your own Task 2 essay: label each paragraph (Intro / Body 1 / Body 2 / Conclusion), underline one complex sentence, circle any vocabulary that could be upgraded to Band 7.</li>
+    <li>Write a new Introduction + thesis for this question: <em>"Governments should ban the use of private cars in city centres. To what extent do you agree?"</em></li>
+  </ol>
+  <p style="margin-top:12px;font-size:0.85rem">📖 <strong>Book pairing:</strong> Collins Writing for IELTS — Units 7–9 (Task 2 essay types).</p>
+</div>
+</main>
+
+<script>
+let s=40*60,iv=null,r=false;
+function startTimer(){if(r){clearInterval(iv);r=false;document.getElementById('startBtn').textContent='▶ Resume';return;}r=true;document.getElementById('startBtn').textContent='⏸ Pause';iv=setInterval(()=>{if(s<=0){clearInterval(iv);document.getElementById('timer').textContent='⏰ STOP!';document.getElementById('timer').style.color='#dc2626';r=false;return;}s--;const m=Math.floor(s/60),sc=s%60;document.getElementById('timer').textContent=`${m}:${sc.toString().padStart(2,'0')}`;if(s<=300)document.getElementById('timer').style.color='#dc2626';else if(s<=600)document.getElementById('timer').style.color='#d97706';},1000);}
+function resetTimer(){clearInterval(iv);r=false;s=40*60;document.getElementById('timer').textContent='40:00';document.getElementById('timer').style.color='#7c3aed';document.getElementById('startBtn').textContent='▶ Start';}
+</script>
+<footer>Session 6 of 12 · LBEnglishCo · Denizli · Band 5.5 → 6.5 · Turkish L1 Aware</footer>
+</body>
+</html>
